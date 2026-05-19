@@ -11,4 +11,4 @@ Formerly:
 - 🌐 Orchestrating various elements of OSS product-led growth
 - 📰 Modernizing editorial workflows and interactive strategy for high-velocity newsrooms
 
-Always happy to chat, feel free to reach out! To read more about my career, please see my LinkedIn or my website (leopostovoit.com)[https://leopostovoit.com/]
+Always happy to chat, feel free to reach out! To read more about my career, please see my LinkedIn or my website https://leopostovoit.com
